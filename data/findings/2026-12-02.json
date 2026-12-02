@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02T03:54:18.781956",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": [
+        {
+          "id": "Nous Blog",
+          "title": "Nous Blog",
+          "link": "https://nousresearch.com/blog",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "date": "Tue, 01 Dec 2026 16:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
