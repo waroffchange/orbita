@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04T15:38:06.484687",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "date": "Thu, 03 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/pillsbury",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
