@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05T16:03:45.156605",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Expanding AI access for California\u2019s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
