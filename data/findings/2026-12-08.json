@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08T19:16:00.526061",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/millennium-expands-openai-access",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
