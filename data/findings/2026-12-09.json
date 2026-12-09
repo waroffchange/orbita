@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09T21:59:00.742768",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "date": "Wed, 09 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "date": "Wed, 09 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "date": "Wed, 09 Dec 2026 09:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/vulnerability-response-with-ai",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "link": "https://openai.com/index/vulnerability-response-with-ai",
+          "date": "Tue, 08 Dec 2026 18:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
