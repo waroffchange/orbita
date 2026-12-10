@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10T23:43:36.936125",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/investing-in-san-francisco-housing",
+          "title": "Investing in San Francisco",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "date": "Thu, 10 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/honoring-human-rights-defenders",
+          "title": "Honoring human rights defenders",
+          "link": "https://openai.com/index/honoring-human-rights-defenders",
+          "date": "Thu, 10 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/policies/au-privacy-information",
+          "title": "Additional privacy information for Australian users",
+          "link": "https://openai.com/policies/au-privacy-information",
+          "date": "Thu, 10 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "title": "Reconstructing molecular structures with AI",
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "date": "Thu, 10 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
