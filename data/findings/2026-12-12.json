@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12T00:07:01.098003",
+  "date": "2026-12-12T22:53:31.453320",
   "github": [],
   "news": [
     {
@@ -8,20 +8,7 @@
     },
     {
       "url": "https://openai.com/news/rss.xml",
-      "new_items": [
-        {
-          "id": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "title": "Introducing GPT\u20116.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "date": "Fri, 11 Dec 2026 19:00:00 GMT"
-        },
-        {
-          "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "date": "Fri, 11 Dec 2026 00:00:00 GMT"
-        }
-      ]
+      "new_items": []
     },
     {
       "url": "https://www.anthropic.com/news",
