@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15T03:07:53.496169",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/norad-tracks-santa-2026",
+          "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+          "link": "https://openai.com/index/norad-tracks-santa-2026",
+          "date": "Mon, 14 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/meet-skydive",
+          "title": "Meet Skydive",
+          "link": "https://openai.com/index/meet-skydive",
+          "date": "Mon, 14 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/preserving-human-understanding",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "link": "https://openai.com/index/preserving-human-understanding",
+          "date": "Mon, 14 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/is-insurance-the-answer",
+          "title": "Is insurance the answer?",
+          "link": "https://openai.com/index/is-insurance-the-answer",
+          "date": "Mon, 14 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/mixi-codex",
+          "title": "How teams across MIXI build software with Codex",
+          "link": "https://openai.com/business/customer-stories/mixi-codex",
+          "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
