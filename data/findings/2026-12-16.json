@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T02:46:11.512525",
+  "date": "2026-12-16T17:45:09.280830",
   "github": [],
   "news": [
     {
@@ -10,28 +10,16 @@
       "url": "https://openai.com/news/rss.xml",
       "new_items": [
         {
-          "id": "https://openai.com/index/the-judgement-bubble",
-          "title": "The judgement bubble",
-          "link": "https://openai.com/index/the-judgement-bubble",
-          "date": "Tue, 15 Dec 2026 18:00:00 GMT"
+          "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "date": "Wed, 16 Dec 2026 00:00:00 GMT"
         },
         {
-          "id": "https://openai.com/index/dynamic-weird-machine-programming",
-          "title": "Dynamic Weird Machine Programming",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming",
-          "date": "Tue, 15 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "id": "https://openai.com/index/enterprise-ai-in-2027",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "link": "https://openai.com/index/enterprise-ai-in-2027",
-          "date": "Tue, 15 Dec 2026 06:00:00 GMT"
-        },
-        {
-          "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "date": "Tue, 15 Dec 2026 08:00:00 GMT"
+          "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "date": "Wed, 16 Dec 2026 00:00:00 GMT"
         }
       ]
     },
