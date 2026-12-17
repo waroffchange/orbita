@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17T13:57:02.354319",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/business/customer-stories/perfectted",
+          "title": "PerfectTed is making AI everyone\u2019s advantage",
+          "link": "https://openai.com/business/customer-stories/perfectted",
+          "date": "Thu, 17 Dec 2026 00:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
