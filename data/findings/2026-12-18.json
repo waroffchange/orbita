@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18T13:35:58.304220",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/global-post-election-report",
+          "title": "Global post-election report",
+          "link": "https://openai.com/index/global-post-election-report",
+          "date": "Thu, 17 Dec 2026 17:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
