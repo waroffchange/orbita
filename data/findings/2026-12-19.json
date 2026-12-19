@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19T12:55:07.675781",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/human-oversight-of-ai-research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "date": "Fri, 18 Dec 2026 11:30:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "date": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/qodo",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "link": "https://openai.com/business/customer-stories/qodo",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/market-beyond-your-means",
+          "title": "Market beyond your means",
+          "link": "https://openai.com/index/market-beyond-your-means",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/faster-inference-with-etched",
+          "title": "From better models to faster inference with Etched",
+          "link": "https://openai.com/index/faster-inference-with-etched",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
