@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-21T16:34:07.725717",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "link": "https://openai.com/index/voyager",
+          "date": "Mon, 21 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/gpt-ada-physics",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "link": "https://openai.com/index/gpt-ada-physics",
+          "date": "Mon, 21 Dec 2026 06:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/next-generation-game-development",
+          "title": "The next generation of game development",
+          "link": "https://openai.com/index/next-generation-game-development",
+          "date": "Mon, 21 Dec 2026 05:44:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
