@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23T14:37:26.343183",
+  "github": [],
+  "news": [
+    {
+      "url": "https://nousresearch.com/blog",
+      "new_items": []
+    },
+    {
+      "url": "https://openai.com/news/rss.xml",
+      "new_items": [
+        {
+          "id": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "date": "Tue, 22 Dec 2026 19:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI\u2019s approach to safety cases",
+          "link": "https://openai.com/index/openai-safety-cases-update",
+          "date": "Tue, 22 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "title": "Opening an OpenAI Office in Canada",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "date": "Tue, 22 Dec 2026 00:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news",
+      "new_items": []
+    }
+  ],
+  "trending": []
+}
